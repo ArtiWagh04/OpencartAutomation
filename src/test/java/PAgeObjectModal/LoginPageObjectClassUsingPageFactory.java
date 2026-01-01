@@ -3,6 +3,7 @@ package PAgeObjectModal;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
+import org.openqa.selenium.support.How;
 import org.openqa.selenium.support.PageFactory;
 
 public class LoginPageObjectClassUsingPageFactory {
@@ -15,7 +16,12 @@ public class LoginPageObjectClassUsingPageFactory {
 	}
 	
 	//locator and finding element(action methods)
-	@FindBy(xpath="//input[@placeholder='Username']") WebElement uname; 
+	//ways to locate the elements using pagefactory class
+	
+	//way - 1
+	@FindBy(how=How.XPATH, using="//input[@placeholder='Username']") WebElement uname; 
+	
+	// way - 2
 	@FindBy(xpath="//input[@placeholder='Password']") WebElement pass; 
 
 	@FindBy(xpath="//button[normalize-space()='Login']") WebElement login; 
